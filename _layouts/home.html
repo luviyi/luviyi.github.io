@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<header class="hero">
+  <h1 class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+  <p class="tagline">{{ site.description }}</p>
+  <a class="read-all" href="#posts">Read all posts ↓</a>
+</header>
+<main id="posts" class="post-list">
+  {% for post in site.posts %}
+  <article class="post-item">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+  </article>
+  {% endfor %}
+</main>

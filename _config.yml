@@ -4,11 +4,10 @@ description: >-
   sharing stories, thoughts, and moments that matter.
 lang: zh-CN
 timezone: America/Winnipeg
-theme: minima
-show_excerpts: true
 permalink: /:year/:title/
-minima:
-  date_format: "%Y-%m-%d"
+markdown: kramdown
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+exclude:
+  - README.md
