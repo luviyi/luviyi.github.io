@@ -1,0 +1,14 @@
+title: The Luviyi Notes
+description: >-
+  Dedicated to all the Luviyis and anyone whose paths may cross ours,
+  sharing stories, thoughts, and moments that matter.
+lang: zh-CN
+timezone: America/Winnipeg
+theme: minima
+show_excerpts: true
+permalink: /:year/:title/
+minima:
+  date_format: "%Y-%m-%d"
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
